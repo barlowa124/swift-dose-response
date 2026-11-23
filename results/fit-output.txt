@@ -1,9 +1,9 @@
 points      16
 bottom      8.3705
 top         91.4769
-ec50        0.510271
+ec50        0.51027
 hill        1.6075
-ic50        0.510271
+ic50        0.51027
 rmse        1.0939
 r-squared   0.99906
-iterations  313 converged=true
+iterations  144 converged=true

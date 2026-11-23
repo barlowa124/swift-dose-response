@@ -114,7 +114,7 @@ public enum CurveFit {
             let fReflected = objective(reflected)
 
             if fReflected < values[0] {
-                let expanded = combine(centroid, reflected, alpha: 2.0, beta: -1.0)
+                let expanded = combine(reflected, centroid, alpha: 2.0, beta: -1.0)
                 let fExpanded = objective(expanded)
                 if fExpanded < fReflected {
                     simplex[n] = expanded; values[n] = fExpanded
